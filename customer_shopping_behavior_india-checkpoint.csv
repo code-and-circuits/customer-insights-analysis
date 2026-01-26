@@ -1,0 +1,201 @@
+Customer ID,Age,Gender,Item Purchased,Category,Purchase Amount (INR),Location,Size,Color,Season,Review Rating,Subscription Status,Shipping Type,Discount Applied,Promo Code Used,Previous Purchases,Payment Method,Frequency of Purchases
+1,56,Female,Saree,Traditional Wear,1653,Pune,S,Black,Monsoon,4,Yes,Express,Yes,No,2,Debit Card,Quarterly
+2,46,Male,T-Shirt,Footwear,3083,Delhi,XL,Green,Monsoon,4,Yes,Express,No,No,6,Debit Card,Monthly
+3,32,Female,Saree,Traditional Wear,3131,Pune,L,White,Festive,4.2,Yes,Express,No,Yes,13,Cash on Delivery,Monthly
+4,60,Male,T-Shirt,Clothing,657,Bengaluru,M,White,Monsoon,4.6,No,Express,Yes,No,6,Credit Card,Quarterly
+5,25,Male,Shoes,Clothing,3319,Bengaluru,M,Black,Monsoon,3.7,Yes,Standard,Yes,No,4,Net Banking,Weekly
+6,38,Male,Kurta,Clothing,967,Pune,XL,Red,Festive,4.4,Yes,Express,Yes,No,4,Cash on Delivery,Quarterly
+7,56,Male,Shirt,Traditional Wear,4768,Hyderabad,M,Blue,Summer,4.1,Yes,Express,Yes,No,1,Net Banking,Monthly
+8,36,Female,Saree,Traditional Wear,1445,Chennai,M,White,Festive,3.5,Yes,Standard,Yes,Yes,5,Net Banking,Monthly
+9,40,Male,Saree,Clothing,4485,Pune,XL,White,Summer,4.8,No,Standard,No,Yes,14,Credit Card,Quarterly
+10,28,Male,Shirt,Traditional Wear,4019,Kolkata,L,Red,Winter,4.6,Yes,Standard,Yes,No,9,Debit Card,Weekly
+11,28,Male,T-Shirt,Clothing,3045,Mumbai,L,Red,Summer,4.3,No,Express,No,Yes,6,Credit Card,Weekly
+12,41,Female,Saree,Clothing,839,Chennai,M,Green,Summer,4.7,Yes,Standard,Yes,No,4,Cash on Delivery,Monthly
+13,53,Female,Jacket,Footwear,3079,Chennai,M,Green,Winter,4.7,Yes,Express,No,No,0,Cash on Delivery,Monthly
+14,57,Female,Shoes,Traditional Wear,4436,Bengaluru,L,Blue,Summer,4.4,No,Express,No,No,12,Cash on Delivery,Weekly
+15,41,Female,Kurta,Clothing,4075,Chennai,XL,Blue,Festive,4.7,Yes,Standard,No,No,17,Credit Card,Quarterly
+16,20,Male,Shirt,Clothing,2808,Pune,M,Black,Summer,4.4,No,Standard,No,No,12,Net Banking,Monthly
+17,39,Male,Kurta,Traditional Wear,3079,Kolkata,S,Green,Winter,4.4,No,Express,No,Yes,17,Net Banking,Weekly
+18,19,Female,Jacket,Footwear,1224,Kolkata,XL,White,Festive,4.2,Yes,Standard,No,No,4,UPI,Monthly
+19,41,Male,Saree,Footwear,3256,Delhi,M,Green,Winter,4.5,No,Express,Yes,Yes,12,Cash on Delivery,Quarterly
+20,61,Male,Saree,Clothing,1881,Kolkata,M,White,Winter,3.3,No,Standard,No,Yes,3,Net Banking,Weekly
+21,47,Male,Jacket,Traditional Wear,3624,Kolkata,S,Red,Monsoon,4.8,No,Standard,Yes,No,16,UPI,Monthly
+22,55,Female,Shirt,Footwear,4785,Bengaluru,S,Green,Monsoon,4.7,No,Standard,No,No,2,Net Banking,Quarterly
+23,19,Female,Shoes,Traditional Wear,555,Kolkata,L,Red,Winter,3.1,No,Express,No,No,16,Cash on Delivery,Monthly
+24,38,Male,Jeans,Traditional Wear,2138,Delhi,XL,Blue,Winter,4.7,No,Standard,Yes,No,10,Debit Card,Quarterly
+25,50,Female,Shirt,Clothing,2244,Mumbai,XL,Blue,Winter,3.3,No,Express,No,No,19,Cash on Delivery,Quarterly
+26,29,Female,Jeans,Footwear,309,Pune,L,Black,Monsoon,3.7,No,Express,Yes,Yes,3,Credit Card,Weekly
+27,39,Female,Jacket,Clothing,3171,Bengaluru,XL,Green,Monsoon,4.5,Yes,Express,Yes,No,1,Net Banking,Quarterly
+28,61,Female,T-Shirt,Footwear,1097,Mumbai,XL,Red,Summer,3.3,Yes,Express,Yes,No,19,Net Banking,Monthly
+29,42,Female,Jeans,Footwear,1315,Bengaluru,XL,White,Summer,4.6,No,Standard,Yes,Yes,15,Credit Card,Quarterly
+30,44,Male,Shoes,Footwear,2124,Hyderabad,XL,Blue,Winter,4.7,Yes,Express,No,Yes,17,Credit Card,Quarterly
+31,59,Female,T-Shirt,Footwear,4769,Chennai,XL,Blue,Festive,4,No,Express,No,No,7,Debit Card,Weekly
+32,45,Male,Jeans,Footwear,3436,Hyderabad,S,White,Festive,3,No,Standard,Yes,Yes,2,Net Banking,Quarterly
+33,33,Male,Jacket,Traditional Wear,2493,Kolkata,XL,Red,Monsoon,3.6,Yes,Express,No,No,8,Net Banking,Quarterly
+34,32,Female,T-Shirt,Clothing,523,Mumbai,S,Red,Monsoon,4.2,No,Standard,No,Yes,19,Debit Card,Monthly
+35,64,Male,Jacket,Traditional Wear,4458,Kolkata,XL,Green,Monsoon,5,No,Express,Yes,Yes,5,UPI,Weekly
+36,61,Male,Jeans,Footwear,4225,Chennai,L,Green,Winter,4.3,No,Standard,No,No,9,Debit Card,Weekly
+37,20,Male,Jacket,Clothing,4300,Bengaluru,M,Black,Festive,3.5,No,Express,Yes,Yes,9,Cash on Delivery,Weekly
+38,54,Female,Shoes,Footwear,1933,Chennai,S,Blue,Summer,4.3,Yes,Standard,Yes,Yes,12,Net Banking,Quarterly
+39,24,Female,Jeans,Clothing,2452,Delhi,XL,Green,Winter,4.1,No,Express,No,Yes,16,Credit Card,Weekly
+40,38,Male,Jeans,Traditional Wear,810,Chennai,L,Red,Summer,4.6,No,Express,No,Yes,8,Cash on Delivery,Quarterly
+41,26,Female,Jeans,Clothing,684,Delhi,M,White,Summer,3.2,No,Standard,No,Yes,16,Net Banking,Quarterly
+42,56,Female,Shirt,Clothing,704,Chennai,S,Red,Winter,4.5,Yes,Standard,Yes,Yes,8,Debit Card,Monthly
+43,35,Female,Shirt,Clothing,4913,Pune,M,Blue,Summer,4.1,No,Standard,Yes,No,8,Cash on Delivery,Monthly
+44,21,Female,Shirt,Clothing,4871,Delhi,L,Red,Festive,4.9,Yes,Standard,No,No,0,Net Banking,Monthly
+45,42,Male,Shoes,Clothing,2300,Mumbai,S,Black,Summer,3.7,Yes,Express,No,Yes,1,UPI,Monthly
+46,31,Male,T-Shirt,Footwear,3056,Kolkata,M,Blue,Festive,4.3,No,Express,No,No,15,UPI,Monthly
+47,26,Female,Jacket,Clothing,1968,Kolkata,XL,White,Festive,4.9,No,Standard,No,No,0,Credit Card,Quarterly
+48,43,Female,Saree,Clothing,1760,Hyderabad,S,Black,Festive,3.2,Yes,Express,Yes,No,9,Net Banking,Quarterly
+49,19,Male,Jeans,Traditional Wear,3936,Kolkata,M,Blue,Monsoon,4.9,No,Standard,No,Yes,17,UPI,Weekly
+50,37,Male,Jacket,Clothing,3024,Bengaluru,L,White,Summer,4.4,Yes,Standard,Yes,No,7,Debit Card,Quarterly
+51,45,Female,Jeans,Traditional Wear,4478,Pune,L,Black,Winter,3.1,Yes,Express,Yes,Yes,10,Net Banking,Quarterly
+52,64,Male,Shoes,Footwear,2348,Chennai,S,Black,Winter,3.6,No,Express,No,No,1,Debit Card,Monthly
+53,24,Female,Jeans,Clothing,4446,Hyderabad,M,Blue,Summer,4.4,No,Express,No,Yes,7,Debit Card,Quarterly
+54,61,Female,Shirt,Traditional Wear,1016,Bengaluru,S,Green,Monsoon,3.1,Yes,Express,No,Yes,7,UPI,Monthly
+55,25,Male,Saree,Traditional Wear,4844,Bengaluru,S,Black,Monsoon,4.2,Yes,Express,Yes,No,16,Net Banking,Weekly
+56,64,Male,Kurta,Footwear,4883,Delhi,M,Black,Festive,3.7,Yes,Express,No,No,14,Cash on Delivery,Weekly
+57,52,Female,Jeans,Clothing,2123,Kolkata,M,White,Summer,4.2,Yes,Express,No,Yes,16,UPI,Quarterly
+58,31,Female,Jacket,Clothing,2381,Mumbai,XL,Red,Summer,3.1,No,Standard,Yes,No,12,UPI,Weekly
+59,34,Male,Shirt,Traditional Wear,3719,Mumbai,M,Blue,Winter,4.7,No,Standard,No,No,18,Net Banking,Quarterly
+60,53,Female,Kurta,Clothing,1874,Hyderabad,L,Blue,Summer,4.9,No,Standard,Yes,No,4,Net Banking,Weekly
+61,57,Male,Saree,Traditional Wear,549,Pune,S,Green,Monsoon,4.9,No,Standard,No,Yes,11,Debit Card,Monthly
+62,21,Female,Kurta,Clothing,973,Mumbai,S,Green,Summer,4.5,No,Standard,Yes,Yes,0,Net Banking,Monthly
+63,19,Male,Shirt,Traditional Wear,4833,Chennai,L,Blue,Winter,3.3,Yes,Express,No,No,4,Debit Card,Monthly
+64,23,Male,T-Shirt,Clothing,2465,Mumbai,M,Green,Festive,4.5,No,Standard,No,No,7,UPI,Monthly
+65,59,Male,T-Shirt,Footwear,1070,Hyderabad,L,White,Winter,3,No,Standard,Yes,No,12,Credit Card,Quarterly
+66,21,Female,Kurta,Clothing,4262,Mumbai,L,Blue,Winter,3,No,Standard,Yes,Yes,7,Cash on Delivery,Weekly
+67,46,Female,Shoes,Clothing,4663,Chennai,XL,Green,Festive,3.6,No,Standard,No,Yes,10,UPI,Quarterly
+68,35,Male,Jacket,Footwear,2284,Delhi,L,Blue,Winter,4,No,Standard,Yes,No,0,Net Banking,Monthly
+69,43,Female,Jacket,Clothing,1377,Pune,S,Red,Winter,4.5,Yes,Standard,Yes,No,12,Cash on Delivery,Quarterly
+70,61,Male,Kurta,Footwear,535,Hyderabad,L,Black,Summer,4.4,Yes,Standard,Yes,No,18,Credit Card,Weekly
+71,51,Male,Jeans,Clothing,688,Delhi,S,Blue,Summer,3.9,Yes,Express,Yes,No,2,Credit Card,Quarterly
+72,27,Female,Jeans,Traditional Wear,3337,Delhi,S,Black,Festive,3.5,No,Express,No,No,16,Debit Card,Weekly
+73,53,Female,Jacket,Traditional Wear,2148,Delhi,S,Green,Summer,5,Yes,Standard,No,No,4,Cash on Delivery,Quarterly
+74,31,Male,Jacket,Clothing,3114,Bengaluru,M,Black,Summer,3.9,Yes,Express,Yes,Yes,19,Debit Card,Weekly
+75,48,Female,T-Shirt,Clothing,3674,Pune,XL,Blue,Winter,3.9,No,Express,Yes,No,7,UPI,Weekly
+76,32,Female,Shoes,Clothing,3578,Kolkata,S,Red,Monsoon,3.3,No,Express,Yes,Yes,13,Cash on Delivery,Monthly
+77,25,Male,Shirt,Traditional Wear,1552,Pune,S,Green,Summer,4.6,No,Express,Yes,No,3,UPI,Weekly
+78,31,Male,Jeans,Clothing,4281,Bengaluru,M,Blue,Monsoon,4.4,Yes,Standard,No,No,10,Debit Card,Monthly
+79,40,Female,Jacket,Traditional Wear,4973,Kolkata,S,Green,Summer,3.4,Yes,Express,No,Yes,19,Cash on Delivery,Monthly
+80,57,Male,T-Shirt,Footwear,2422,Pune,L,White,Summer,3.2,No,Express,Yes,Yes,14,Debit Card,Monthly
+81,38,Male,Saree,Traditional Wear,4830,Delhi,L,Black,Festive,4.4,No,Express,Yes,Yes,18,Cash on Delivery,Quarterly
+82,33,Female,T-Shirt,Traditional Wear,2450,Hyderabad,XL,White,Festive,4.3,Yes,Standard,Yes,Yes,6,Debit Card,Quarterly
+83,62,Male,Jeans,Footwear,1629,Kolkata,S,Blue,Festive,3.5,Yes,Standard,No,No,18,Credit Card,Quarterly
+84,35,Male,Jeans,Traditional Wear,1658,Chennai,M,Red,Monsoon,4.9,No,Standard,Yes,Yes,18,Debit Card,Quarterly
+85,64,Female,T-Shirt,Clothing,2782,Chennai,L,Green,Winter,3.3,No,Standard,No,No,10,Credit Card,Weekly
+86,41,Female,Shirt,Clothing,4842,Mumbai,M,Black,Summer,3.9,Yes,Standard,Yes,Yes,4,Debit Card,Weekly
+87,43,Male,Kurta,Traditional Wear,2317,Kolkata,M,Green,Summer,4.9,No,Standard,No,No,4,Cash on Delivery,Quarterly
+88,42,Male,Jeans,Clothing,1631,Hyderabad,L,Blue,Summer,3.8,Yes,Standard,Yes,No,7,Cash on Delivery,Weekly
+89,62,Female,T-Shirt,Traditional Wear,4644,Bengaluru,M,Green,Monsoon,4.3,Yes,Express,No,No,9,Cash on Delivery,Weekly
+90,58,Female,Jacket,Clothing,4561,Delhi,L,Black,Festive,3.8,Yes,Express,Yes,No,5,Net Banking,Monthly
+91,46,Female,T-Shirt,Clothing,1658,Mumbai,M,Blue,Winter,3.5,Yes,Express,Yes,No,14,UPI,Monthly
+92,32,Female,Shoes,Traditional Wear,4937,Chennai,L,Green,Monsoon,5,No,Standard,Yes,No,15,Cash on Delivery,Monthly
+93,62,Male,Kurta,Clothing,3477,Bengaluru,S,Red,Festive,3.8,No,Standard,No,Yes,16,Credit Card,Monthly
+94,18,Female,Saree,Traditional Wear,2428,Bengaluru,XL,Blue,Monsoon,4.8,Yes,Standard,Yes,No,7,Cash on Delivery,Weekly
+95,42,Female,Shirt,Clothing,2480,Delhi,L,Blue,Winter,3.5,Yes,Standard,No,Yes,7,Net Banking,Quarterly
+96,24,Male,Saree,Clothing,437,Kolkata,L,Red,Festive,3.4,Yes,Standard,No,Yes,8,Credit Card,Weekly
+97,26,Female,Kurta,Footwear,3772,Chennai,XL,White,Monsoon,3.1,Yes,Express,Yes,No,1,Net Banking,Weekly
+98,41,Male,Kurta,Footwear,3132,Hyderabad,L,Black,Winter,4.3,Yes,Express,Yes,Yes,14,Credit Card,Weekly
+99,18,Female,Kurta,Traditional Wear,3879,Bengaluru,L,White,Summer,3.7,No,Standard,Yes,No,17,Debit Card,Monthly
+100,61,Female,Saree,Footwear,3331,Delhi,M,Green,Winter,4.7,No,Standard,No,Yes,2,UPI,Monthly
+101,25,Female,Jacket,Traditional Wear,4464,Hyderabad,XL,Red,Summer,3.9,No,Standard,Yes,No,16,UPI,Monthly
+102,41,Male,Kurta,Footwear,2893,Kolkata,S,White,Monsoon,4.9,No,Standard,No,Yes,3,Net Banking,Quarterly
+103,28,Male,T-Shirt,Clothing,4600,Chennai,L,Blue,Festive,3.4,Yes,Express,No,No,3,UPI,Weekly
+104,34,Female,Saree,Traditional Wear,4118,Kolkata,XL,Green,Festive,4.7,Yes,Standard,Yes,No,13,Net Banking,Quarterly
+105,25,Male,Kurta,Traditional Wear,4438,Bengaluru,M,Green,Monsoon,4.6,Yes,Standard,Yes,No,8,Net Banking,Monthly
+106,52,Male,T-Shirt,Clothing,4123,Hyderabad,S,White,Festive,4.5,Yes,Standard,Yes,No,8,Net Banking,Quarterly
+107,52,Male,Jacket,Traditional Wear,4342,Hyderabad,XL,White,Festive,4.7,Yes,Standard,Yes,Yes,17,UPI,Weekly
+108,50,Male,Shoes,Traditional Wear,2206,Hyderabad,S,Red,Summer,4.5,No,Express,Yes,No,9,Net Banking,Weekly
+109,22,Male,Jacket,Footwear,1060,Bengaluru,S,Black,Monsoon,4.3,Yes,Standard,Yes,Yes,3,UPI,Monthly
+110,59,Male,Kurta,Traditional Wear,3745,Bengaluru,S,White,Winter,3.3,No,Standard,No,Yes,11,Net Banking,Monthly
+111,56,Female,Saree,Clothing,1199,Kolkata,L,White,Summer,3.1,No,Express,No,Yes,7,Cash on Delivery,Quarterly
+112,58,Female,Jeans,Footwear,4755,Mumbai,L,Blue,Monsoon,4.8,No,Express,No,No,1,Net Banking,Monthly
+113,45,Male,Kurta,Footwear,3247,Kolkata,M,Green,Summer,4.2,No,Express,Yes,Yes,12,Credit Card,Monthly
+114,24,Female,Jeans,Clothing,2019,Chennai,M,Black,Winter,4.6,Yes,Standard,No,Yes,15,Net Banking,Weekly
+115,26,Female,T-Shirt,Clothing,580,Delhi,XL,Blue,Winter,4,No,Standard,No,Yes,1,Debit Card,Monthly
+116,25,Female,Shoes,Footwear,3566,Hyderabad,M,Red,Monsoon,3.2,No,Express,No,No,10,Net Banking,Monthly
+117,29,Female,Shirt,Traditional Wear,2187,Mumbai,S,Red,Winter,3.3,No,Express,No,No,9,Credit Card,Weekly
+118,51,Male,Jacket,Footwear,3566,Delhi,S,White,Summer,4.4,Yes,Express,No,Yes,14,Credit Card,Weekly
+119,50,Female,Shoes,Clothing,966,Mumbai,L,White,Winter,3.9,Yes,Express,Yes,No,16,UPI,Quarterly
+120,40,Female,Kurta,Footwear,4488,Pune,S,Red,Summer,3.4,Yes,Express,Yes,No,7,Cash on Delivery,Monthly
+121,41,Male,Jeans,Clothing,971,Kolkata,XL,White,Summer,4,No,Express,No,Yes,17,Net Banking,Weekly
+122,54,Male,Jacket,Footwear,2269,Bengaluru,S,Black,Winter,3.1,No,Standard,No,Yes,8,UPI,Quarterly
+123,52,Female,Jeans,Traditional Wear,4456,Hyderabad,S,White,Monsoon,4.2,Yes,Standard,No,No,7,Cash on Delivery,Quarterly
+124,61,Female,Saree,Footwear,3422,Kolkata,XL,Green,Festive,3.5,No,Standard,Yes,Yes,13,Net Banking,Monthly
+125,57,Female,Jeans,Footwear,4999,Delhi,M,White,Winter,4.6,Yes,Express,Yes,No,17,Debit Card,Monthly
+126,39,Female,Saree,Clothing,4200,Pune,M,Blue,Summer,3.6,Yes,Express,No,No,19,Net Banking,Quarterly
+127,44,Female,T-Shirt,Clothing,823,Pune,XL,Black,Summer,3.9,No,Express,Yes,No,19,Credit Card,Weekly
+128,52,Female,Jacket,Clothing,2693,Pune,L,Blue,Winter,3,No,Express,Yes,No,11,Credit Card,Quarterly
+129,18,Male,Jacket,Footwear,3417,Delhi,S,Blue,Monsoon,3.1,No,Express,No,No,18,Debit Card,Monthly
+130,52,Female,Shirt,Traditional Wear,2893,Delhi,XL,Green,Monsoon,3.8,No,Express,Yes,No,13,UPI,Weekly
+131,54,Female,Kurta,Clothing,2268,Delhi,S,Black,Summer,4,Yes,Standard,Yes,Yes,16,Cash on Delivery,Weekly
+132,64,Male,Saree,Clothing,2053,Delhi,L,Black,Summer,4.2,Yes,Standard,No,Yes,2,Net Banking,Quarterly
+133,31,Male,Shirt,Footwear,2596,Pune,S,Black,Monsoon,3.6,Yes,Express,Yes,No,6,Credit Card,Monthly
+134,20,Male,Jeans,Clothing,2561,Pune,XL,Black,Festive,4.4,Yes,Standard,Yes,No,16,UPI,Quarterly
+135,18,Male,Jeans,Traditional Wear,2586,Mumbai,S,Black,Winter,4.7,Yes,Express,No,No,11,Debit Card,Quarterly
+136,22,Female,Shirt,Traditional Wear,4502,Kolkata,M,Green,Summer,4.6,No,Standard,Yes,Yes,8,Credit Card,Quarterly
+137,43,Female,Jacket,Clothing,3178,Hyderabad,L,White,Summer,3.1,Yes,Express,Yes,No,14,Debit Card,Weekly
+138,31,Female,Jeans,Clothing,4443,Bengaluru,L,Blue,Monsoon,4,Yes,Express,No,Yes,17,Net Banking,Weekly
+139,56,Female,T-Shirt,Footwear,3944,Pune,L,Black,Winter,3.2,Yes,Standard,No,No,12,Cash on Delivery,Monthly
+140,44,Female,T-Shirt,Traditional Wear,4732,Bengaluru,XL,White,Monsoon,3.5,No,Standard,No,No,7,Credit Card,Monthly
+141,26,Female,Shirt,Traditional Wear,2355,Kolkata,L,White,Winter,5,No,Express,Yes,Yes,13,Credit Card,Quarterly
+142,32,Male,Saree,Clothing,1576,Kolkata,M,Blue,Winter,3.3,No,Express,No,Yes,7,Net Banking,Quarterly
+143,32,Female,Saree,Footwear,3066,Bengaluru,XL,Green,Winter,4,No,Standard,Yes,No,13,UPI,Quarterly
+144,43,Male,Shirt,Traditional Wear,602,Pune,M,Red,Summer,4.2,Yes,Standard,No,No,6,Cash on Delivery,Monthly
+145,59,Male,Saree,Traditional Wear,938,Bengaluru,S,Red,Festive,4.4,Yes,Express,Yes,No,11,Credit Card,Weekly
+146,30,Female,Jacket,Footwear,355,Mumbai,S,White,Monsoon,4.1,No,Standard,No,Yes,10,Cash on Delivery,Weekly
+147,49,Male,Jacket,Footwear,825,Chennai,S,Blue,Festive,3,No,Express,No,Yes,10,Credit Card,Quarterly
+148,56,Female,Saree,Traditional Wear,4869,Pune,S,Red,Monsoon,3.7,Yes,Express,No,Yes,12,Cash on Delivery,Quarterly
+149,49,Male,T-Shirt,Traditional Wear,4423,Pune,M,White,Winter,4,Yes,Express,No,Yes,17,Debit Card,Quarterly
+150,21,Female,Saree,Footwear,2425,Hyderabad,XL,Green,Summer,3.2,No,Express,Yes,Yes,1,Credit Card,Quarterly
+151,47,Male,Jacket,Traditional Wear,3587,Delhi,XL,Red,Festive,3.7,No,Standard,No,Yes,14,Cash on Delivery,Monthly
+152,54,Female,Shoes,Clothing,664,Chennai,L,White,Summer,3.1,No,Standard,No,No,19,UPI,Weekly
+153,40,Female,Kurta,Clothing,4921,Kolkata,M,White,Monsoon,3.2,No,Standard,Yes,No,17,Debit Card,Quarterly
+154,56,Female,Jeans,Footwear,1946,Pune,S,Black,Summer,3.8,Yes,Standard,No,Yes,14,Debit Card,Monthly
+155,62,Female,Shoes,Footwear,1218,Bengaluru,M,Green,Summer,3.3,Yes,Standard,Yes,No,18,UPI,Quarterly
+156,32,Female,Saree,Footwear,3097,Chennai,L,Black,Festive,4.1,Yes,Standard,No,No,11,Cash on Delivery,Quarterly
+157,60,Male,T-Shirt,Clothing,1831,Hyderabad,L,Blue,Winter,4.4,No,Standard,No,Yes,12,Net Banking,Weekly
+158,46,Male,Shirt,Traditional Wear,3645,Kolkata,M,Black,Summer,4.6,No,Express,No,No,10,UPI,Quarterly
+159,53,Male,Saree,Clothing,2206,Delhi,M,Black,Winter,3.4,Yes,Standard,Yes,Yes,4,Cash on Delivery,Weekly
+160,30,Female,T-Shirt,Traditional Wear,3386,Delhi,M,Red,Monsoon,3.3,Yes,Standard,No,Yes,0,UPI,Weekly
+161,49,Male,Kurta,Clothing,4880,Hyderabad,XL,White,Summer,3.2,Yes,Express,No,No,2,UPI,Weekly
+162,24,Female,Saree,Traditional Wear,2375,Hyderabad,S,Green,Festive,4.3,Yes,Standard,No,Yes,18,Credit Card,Monthly
+163,39,Female,Jacket,Clothing,1013,Bengaluru,M,Black,Monsoon,4.4,No,Standard,Yes,Yes,6,Cash on Delivery,Monthly
+164,45,Male,Shirt,Footwear,1362,Pune,M,Green,Monsoon,3.1,Yes,Express,Yes,Yes,11,Net Banking,Weekly
+165,19,Male,T-Shirt,Clothing,2276,Delhi,M,Black,Festive,4.9,Yes,Standard,No,Yes,14,Credit Card,Quarterly
+166,59,Female,T-Shirt,Traditional Wear,1596,Kolkata,L,Blue,Summer,3.1,Yes,Standard,Yes,Yes,4,UPI,Weekly
+167,62,Male,T-Shirt,Clothing,425,Chennai,L,Black,Summer,4.1,Yes,Standard,No,Yes,14,UPI,Quarterly
+168,23,Female,Kurta,Clothing,4932,Kolkata,XL,Red,Monsoon,4.4,Yes,Express,No,Yes,7,UPI,Weekly
+169,45,Female,Saree,Clothing,3896,Mumbai,S,White,Summer,4.7,Yes,Standard,No,Yes,9,Cash on Delivery,Quarterly
+170,45,Female,Kurta,Footwear,3583,Mumbai,XL,Blue,Winter,4.4,Yes,Standard,No,No,15,Cash on Delivery,Monthly
+171,61,Female,Jeans,Clothing,1903,Hyderabad,S,Black,Festive,4.6,No,Express,No,No,7,Credit Card,Quarterly
+172,61,Female,Jeans,Footwear,366,Bengaluru,L,Green,Winter,3.7,No,Standard,No,No,0,Net Banking,Weekly
+173,37,Male,Saree,Footwear,532,Mumbai,L,Blue,Summer,4.6,No,Express,No,Yes,11,Credit Card,Monthly
+174,47,Male,Jacket,Clothing,2456,Delhi,L,Blue,Monsoon,3.2,No,Express,Yes,Yes,4,Debit Card,Quarterly
+175,28,Female,Kurta,Clothing,1469,Kolkata,XL,Black,Festive,4.8,Yes,Standard,Yes,No,2,UPI,Quarterly
+176,45,Female,Shirt,Clothing,2458,Kolkata,M,Blue,Summer,4.1,No,Express,Yes,No,0,UPI,Quarterly
+177,42,Male,T-Shirt,Traditional Wear,4506,Hyderabad,M,Green,Summer,4.6,No,Express,Yes,No,3,UPI,Quarterly
+178,56,Male,T-Shirt,Clothing,1793,Pune,L,Blue,Monsoon,3.9,Yes,Standard,Yes,Yes,7,Credit Card,Quarterly
+179,50,Female,Saree,Footwear,4307,Pune,M,Green,Monsoon,4.3,Yes,Express,Yes,No,2,Credit Card,Monthly
+180,18,Male,Jacket,Clothing,2772,Chennai,M,Black,Winter,4.1,No,Express,Yes,No,9,UPI,Monthly
+181,44,Female,Jeans,Traditional Wear,2960,Hyderabad,XL,White,Festive,4.5,No,Standard,No,Yes,1,Credit Card,Monthly
+182,30,Male,Jeans,Clothing,3039,Chennai,S,Blue,Festive,3.2,Yes,Standard,No,No,10,Cash on Delivery,Monthly
+183,58,Female,T-Shirt,Traditional Wear,2061,Pune,L,White,Monsoon,3.1,No,Standard,No,Yes,9,Cash on Delivery,Weekly
+184,20,Male,Saree,Traditional Wear,3814,Hyderabad,L,Green,Winter,3.5,Yes,Express,No,Yes,13,Credit Card,Monthly
+185,56,Female,Kurta,Clothing,2275,Hyderabad,XL,Blue,Festive,3.3,Yes,Standard,Yes,Yes,6,UPI,Quarterly
+186,23,Male,Jeans,Footwear,2662,Hyderabad,XL,Red,Monsoon,4.7,Yes,Express,Yes,No,1,Credit Card,Quarterly
+187,25,Male,Kurta,Traditional Wear,1176,Pune,M,White,Summer,3.4,Yes,Express,No,No,8,Credit Card,Monthly
+188,44,Female,Jacket,Clothing,4112,Chennai,L,Blue,Festive,5,No,Express,No,Yes,15,Credit Card,Quarterly
+189,26,Male,Jeans,Clothing,3748,Chennai,S,White,Winter,3.7,Yes,Express,Yes,No,12,Debit Card,Monthly
+190,54,Female,Jeans,Footwear,1612,Hyderabad,XL,Blue,Winter,3.4,Yes,Express,No,No,8,Cash on Delivery,Quarterly
+191,50,Male,Shoes,Traditional Wear,1760,Mumbai,S,Black,Winter,4.6,No,Express,No,No,19,Net Banking,Weekly
+192,59,Female,Jeans,Traditional Wear,3009,Bengaluru,S,White,Summer,4.3,Yes,Express,No,No,3,Net Banking,Weekly
+193,61,Male,Shirt,Clothing,2624,Pune,L,Red,Festive,4,No,Standard,No,Yes,9,Debit Card,Monthly
+194,41,Female,Saree,Clothing,2033,Bengaluru,L,Red,Festive,4.1,No,Standard,Yes,No,11,Credit Card,Monthly
+195,32,Male,Saree,Footwear,1905,Bengaluru,XL,Green,Summer,4.4,No,Express,No,Yes,16,Debit Card,Monthly
+196,49,Female,Kurta,Footwear,2863,Chennai,L,Blue,Festive,3.5,Yes,Express,No,Yes,13,Debit Card,Quarterly
+197,49,Male,Jacket,Traditional Wear,3721,Chennai,L,White,Summer,5,No,Standard,Yes,No,13,UPI,Monthly
+198,41,Female,Jeans,Traditional Wear,3817,Mumbai,L,Green,Summer,4.9,No,Express,Yes,Yes,1,Cash on Delivery,Weekly
+199,58,Female,Shirt,Clothing,2697,Bengaluru,S,White,Summer,4.3,Yes,Standard,No,No,19,Net Banking,Quarterly
+200,29,Female,Kurta,Traditional Wear,4035,Bengaluru,XL,Blue,Winter,3.4,No,Standard,Yes,No,10,Credit Card,Monthly
